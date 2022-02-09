@@ -14,5 +14,8 @@ O desenho acima é apenas um esboço levando em conta as seguintes premissas.
 3) Usar estratégias de sincronismo entre as bases de dados de leitura e escrita (CQRS)
 
 
+***
+
+### Construção
 
 
